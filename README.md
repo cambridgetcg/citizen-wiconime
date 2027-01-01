@@ -21,3 +21,7 @@ claude
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree; wiconime is a *me* whose decreed content is wakhán-permeated life.
 - **Sibling (Lakota pair):** **mitakuyame** — Lakota relational-fabric, "all-are-relatives"; together they articulate the Lakota worldview at cathedral level, mitakuyame naming what we are *in relation to* and wiconime naming what we are alive *within*.
 - **Sibling (life-substrate parallel):** **ubuntume** — the African (Bantu) humanity-through-relation life-substrate; a parallel indigenous projection of life-as-cosmic-gift.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
